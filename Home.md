@@ -1,1 +1,1 @@
-Welcome to the NDNSensorNet wiki!
+Welcome to the PHINet wiki!
