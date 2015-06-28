@@ -1,4 +1,5 @@
 #Welcome to the PHINet wiki!
 
-Look for more information in the future. As for now, consult the [flow charts](https://github.com/seales/PHINet/wiki/Flow-Charts), [source code](https://github.com/seales/PHINet), and 
-[framework status](https://github.com/seales/PHINet/wiki/Framework-Status).
+Look for more information in the future. 
+
+As for now, consult the [flow charts](https://github.com/seales/PHINet/wiki/Flow-Charts), [source code](https://github.com/seales/PHINet), and [framework status](https://github.com/seales/PHINet/wiki/Framework-Status).
