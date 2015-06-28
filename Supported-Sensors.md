@@ -1,0 +1,1 @@
+We currently only support the HeartbeatSensor integrated into the phone but hope to add more in the near future.
